@@ -1,14 +1,14 @@
 Welcome to the Robot-2020 wiki!
 
 # Groups
-* Infrastructure/simulator
+* Infrastructure/simulator - Alex
 * Electronics
 * Motion Control/Encoders/PID
 * User Input/Output/Dashboards - Cooper, Chris
 * Network Tables
-* Autonomous - Jack
+* Autonomous - Jack, Alex
 * Subsystems
-* Vision
+* Vision - Alex
 * encoder sensor
 * Other sensors
 * Testing  - Chris
