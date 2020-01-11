@@ -4,7 +4,7 @@ Welcome to the Robot-2020 wiki!
 * Infrastructure/simulator
 * Electronics
 * Motion Control/Encoders/PID
-* User Input/Output/Dashboards - Cooper
+* User Input/Output/Dashboards - Cooper, Chris
 * Network Tables
 * Autonomous - Jack
 * Subsystems
