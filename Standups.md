@@ -1,3 +1,12 @@
+# 2020-01-15
+* Chris - 
+* Nathan - 
+* Alex - 
+* Caiden - 
+* Zach - 
+* Jack - 
+* Cooper -
+
 # 2020-01-13 Monday
 * Chris - Working on Network Tables need to get to Zach
 * Nathan - 
@@ -7,14 +16,6 @@
 * Jack - Learning Autonomous with intent to move forward
 * Cooper - Learning Python
 
-# 2020-01-15
-* Chris - 
-* Nathan - 
-* Alex - 
-* Caiden - 
-* Zach - 
-* Jack - 
-* Cooper -
 
 # 2020-MM-DD
 * Chris - 
