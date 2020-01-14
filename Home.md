@@ -1,5 +1,7 @@
 Welcome to the Robot-2020 wiki!
 
+[Standups](https://github.com/Raptacon/Robot-2020/wiki/Standups)
+
 # Groups
 * Infrastructure/simulator - Alex
 * Electronics - Chris
