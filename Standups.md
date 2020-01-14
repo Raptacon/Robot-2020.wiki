@@ -1,4 +1,4 @@
-# 2020-01-15
+# 2020-01-15 Wednesday
 * Chris - 
 * Nathan - 
 * Alex - 
@@ -17,7 +17,7 @@
 * Cooper - Learning Python
 
 
-# 2020-MM-DD
+# 2020-MM-DD DayOfWeek
 * Chris - 
 * Nathan - 
 * Alex - 
