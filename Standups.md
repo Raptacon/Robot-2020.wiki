@@ -1,3 +1,33 @@
+# 2020-01-18 Saturday
+## Chris
+- Y: Worked with Zach on Network Tables, Read on robot code 
+- T: Learn Majic Robot Framework, Work with jack on automonmous mode and pytest
+- B: None
+## Nathan
+- Y:
+- T: Not-here
+- B:
+## Alex
+- Y: Worked with Cooper practicing electronics and Alex's Lab board (Gen)
+- T: PUtting SparkMax, VictorSPX and TalonSRX on the Lab board (Gen)
+- B: 
+## Caiden
+- Y: Worked on Sparkmax followers
+- T: Start on the Falcon500s
+- B: Need JST4pin to CanBus connectors
+## Zach
+- Y: 
+- T: Not here
+- B: 
+## Jack 
+- Y: Started working on physics.py to get robot to show up in 2020 code, Got Github to work
+- T: Working on autonomous code for real
+- B:
+## Cooper
+- Y: Worked on Canbus wiring
+- T: Continue to work on CANbus wiring
+- B:
+
 # 2020-01-17 Friday
 ## Chris 
 - Y: Working Zach on NetworkTables and build pipeline. R&D Robot on Rails
