@@ -2,7 +2,7 @@
 ## Chris
 - Y: Worked with Zach on Network Tables, Read on robot code 
 - T: Learn Majic Robot Framework, Work with jack on automonmous mode and pytest
-- B: None
+- B: Don't understand how Joystick goes from laptop to robot
 ## Nathan
 - Y:
 - T: Not-here
