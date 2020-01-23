@@ -1,7 +1,36 @@
+# 2020-01-20 Wednesday
+## Chris
+- Y:
+- T: Support
+- B:
+## Nathan
+- Y:
+- T:
+- B:
+## Alex
+- Y: Not here
+- T: Work on vision pipeline
+- B:
+## Caiden
+- Y: Started through-bore encoders
+- T: Continue through-bore encoders
+- B:
+## Zach
+- Y: Not here
+- T: Shuffleboard and customizable sensitivity
+- B: Syntax and libraries
+## Jack
+- Y: Looked at Magic bot
+- T: Magic bot simple
+- B:
+## Cooper
+- Y: Wiring chassis
+- T: Wiring chassis
+- B:
 # 2020-01-18 Saturday
 ## Chris
 - Y: Worked with Zach on Network Tables, Read on robot code 
-- T: Learn Majic Robot Framework, Work with jack on automonmous mode and pytest
+- T: Learn Magic Robot Framework, Work with jack on autonomous mode and pytest
 - B: Don't understand how Joystick goes from laptop to robot
 ## Nathan
 - Y:
@@ -9,7 +38,7 @@
 - B:
 ## Alex
 - Y: Worked with Cooper practicing electronics and Alex's Lab board (Gen)
-- T: PUtting SparkMax, VictorSPX and TalonSRX on the Lab board (Gen)
+- T: Putting SparkMax, VictorSPX and TalonSRX on the Lab board (Gen)
 - B: 
 ## Caiden
 - Y: Worked on Sparkmax followers
