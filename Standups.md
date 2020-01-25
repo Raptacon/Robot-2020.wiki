@@ -21,7 +21,7 @@
 - B: 
 ## Jack
 - Y: Magic bot simulation to get motors to start
-- T: Working on tasks Nathan gave him. Create gradual increase and decrease in motor power. Create an abort button in simulation
+- T: Working on tasks Nathan gave him. Create gradual increase and decrease in motor power (Issue #31). Create an abort button in simulation (Issue #32)
 - B:
 ## Cooper
 - Y: Wiring chassis
