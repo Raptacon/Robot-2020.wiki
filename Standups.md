@@ -1,3 +1,32 @@
+# 2020-01-24 Friday
+## Chris
+- Y: Worked on Network Tables
+- T: Add new channel for GitHub notifications, Magic Robot
+- B:
+## Nathan
+- Y: 
+- T: navx
+- B:
+## Alex
+- Y: Most basic level of Magic bot working on the drive train
+- T: More of the drive train (Issue#30)
+- B:
+## Caiden
+- Y: Started through-bore encoders
+- T: Continue through-bore encoders (Issue #8)
+- B:
+## Zach
+- Y: Shuffleboard and customizable sensitivity
+- T: Similar to last time, explore more pieces of library and work on widgest (Issue #27)
+- B: 
+## Jack
+- Y: Magic bot simulation to get motors to start
+- T: Working on tasks Nathan gave him. Create gradual increase and decrease in motor power. Create an abort button in simulation
+- B:
+## Cooper
+- Y: Wiring chassis
+- T: Wiring chassis
+- B:
 # 2020-01-20 Wednesday
 ## Chris
 - Y:
