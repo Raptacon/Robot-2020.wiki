@@ -1,5 +1,34 @@
 # 2020-01-24 Friday
 ## Chris
+- Y: Worked on Magic Robot and support
+- T: More support
+- B:
+## Nathan
+- Y: Not here
+- T: 
+- B:
+## Alex
+- Y: Not here, before that working on drivetrain(i30)
+- T: More of the drive train (Issue#30)
+- B: 
+## Caiden
+- Y: Dumped through-bore encoders and started a config file for robotmap
+- T: Continue config(i33)
+- B:
+## Zach
+- Y: Not here
+- T: Sensitivity and wherever else
+- B: 
+## Jack
+- Y: 1 test done (i31)
+- T: Abort button(i32)
+- B:
+## Cooper
+- Y: Electronic chassis
+- T: Other assignment
+- B:
+# 2020-01-24 Friday
+## Chris
 - Y: Worked on Network Tables
 - T: Add new channel for GitHub notifications, Magic Robot
 - B:
