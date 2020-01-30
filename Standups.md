@@ -1,3 +1,32 @@
+# 2020-01-29 Wednesday
+## Chris
+- Y: Setting up simple drivetrain implementing ctre falcons
+- T: Break sensors, helping Zach with questions
+- B:
+## Nathan
+- Y: Wrote simple code for robot
+- T: Not here
+- B:
+## Alex
+- Y: Worked on drivetrain component
+- T: Finish drivetrain component
+- B: 
+## Caiden
+- Y: nothing
+- T: Config files
+- B:
+## Zach
+- Y: Sensitivity over network tables
+- T: Learn more about components and magic
+- B: 
+## Jack
+- Y: Troubleshooting sim on personal laptop
+- T: Same thing
+- B: Sim on laptop not working
+## Cooper
+- Y: Electronics
+- T: Not here, pep band
+- B:
 # 2020-01-24 Friday
 ## Chris
 - Y: Worked on Magic Robot and support
