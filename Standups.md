@@ -1,3 +1,32 @@
+# 2020-02-1 Saturday
+## Chris
+- Y:
+- T: Not here
+- B:
+## Nathan
+- Y: All of it
+- T: 
+- B:
+## Alex
+- Y: Tweaked Drivetrain, troubleshooting deploy issues
+- T: Finish deploy issues, test code
+- B: Deploy issues and env
+## Caiden
+- Y: nothing
+- T: Config/Drivetrain integration
+- B:
+## Zach
+- Y: Plan for shooters set up
+- T: Continue that
+- B: 
+## Jack
+- Y: Fixed issue
+- T: Switching from auto to teleop
+- B:
+## Cooper
+- Y: Electronics
+- T: Electronics
+- B:
 # 2020-01-29 Wednesday
 ## Chris
 - Y: Setting up simple drivetrain implementing ctre falcons
