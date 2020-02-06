@@ -1,3 +1,33 @@
+# 2020-02-5 Wednesday
+Note: no standups Monday due to very short meeting
+## Chris
+- Y: Not here
+- T: Not here
+- B: Not here
+## Nathan
+- Y: Not here 
+- T: Code review, help students
+- B:
+## Alex
+- Y: Joystick code
+- T: Vision sensing moiveing towards an object
+- B: 
+## Caiden
+- Y: Config and drivetrain stuff
+- T: Drivetrain stuff
+- B: Formatting issues, deploy issues
+## Zach
+- Y: Finish shooter logic
+- T: run shooter through simulation, start testing
+- B: Interface with hardware/library stuff
+## Jack
+- Y: nothing
+- T: Drivetrain in autonomous
+- B:
+## Cooper
+- Y: Electronics
+- T: Electronics
+- B:
 # 2020-02-1 Saturday
 ## Chris
 - Y:
