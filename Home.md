@@ -16,21 +16,22 @@ Welcome to the Robot-2020 wiki!
 * Testing  - Chris
 
 # To-do list 2/15
-- Basic Autonomous
-- Controller component
-- Wire doofenshmirtz
-- Test shooter
+- ~~Basic Autonomous~~
+- ~~Controller component~~
+- ~~Wire doofenshmirtz~~
+- ~~Test shooter~~
 - Test shooter code
-- Test intake
+- ~~Test intake~~
 - Test intake code
-- Test lifter
-- Code lifter
+- ~~Test lifter~~
+- ~~Code lifter~~
 - Test lifter code
-- Motor current limits
-- Joystick for on robot components
+- ~~Motor current limits~~
+- ~~Joystick for on robot components~~
 - Camera streams
 - Set up gyroscope
-- Pull requests/merge branches
+- ~~Pull requests/merge branches~~
+- Config maps for each robot
 
 Bonus:
 - Vision
