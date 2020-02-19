@@ -25,7 +25,7 @@ Welcome to the Robot-2020 wiki!
 - ~~Code lifter~~
 - ~~Motor current limits~~
 - ~~Joystick for on robot components~~
-- ~~Pull requests/merge branches~~
+- ~~Pull requests/merge branches~~  
 
 - Camera streams
 - Set up gyroscope
