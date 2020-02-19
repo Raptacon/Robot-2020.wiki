@@ -20,18 +20,19 @@ Welcome to the Robot-2020 wiki!
 - ~~Controller component~~
 - ~~Wire doofenshmirtz~~
 - ~~Test shooter~~
-- Test shooter code
 - ~~Test intake~~
-- Test intake code
 - ~~Test lifter~~
 - ~~Code lifter~~
-- Test lifter code
 - ~~Motor current limits~~
 - ~~Joystick for on robot components~~
+- ~~Pull requests/merge branches~~
+
 - Camera streams
 - Set up gyroscope
-- ~~Pull requests/merge branches~~
 - Config maps for each robot
+- Test lifter code
+- Test shooter code
+- Test intake code
 
 Bonus:
 - Vision
